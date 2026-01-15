@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "courtlistener": {
+      "command": "npx",
+      "args": ["mcp-remote", "http://localhost:8181/mcp"],
+      "env": {}
+    },
+    "perplexity": {
+      "command": "npx",
+      "args": ["-y", "@perplexity-ai/mcp-server"],
+      "env": {
+        "PERPLEXITY_API_KEY": "YOUR_PERPLEXITY_API_KEY"
+      }
+    }
+  }
+}
